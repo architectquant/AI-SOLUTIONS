@@ -836,14 +836,7 @@ the goal is to understand **why the algorithms work**, not only how to call them
 
 
 
-
-
 <br>
-<br>
-
-
-
-
 
 
 
@@ -877,23 +870,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </p>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -941,18 +917,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 <br><br><br>
-
-
-
-
-
-
-
-
----
-
-
-
 
 
 
